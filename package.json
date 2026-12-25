@@ -23,7 +23,7 @@
         "alpinejs": "^3.17.2",
         "chart.js": "^4.5.1",
         "postcss-nesting": "^13.0.2",
-        "sass": "^1.104.1",
+        "sass": "^2.0.0",
         "sass-loader": "^16.0.8",
         "sass-migrator": "^2.6.1"
     },
